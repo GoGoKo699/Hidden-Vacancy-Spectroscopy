@@ -1,0 +1,23 @@
+# Hidden Vacancy Spectroscopy
+
+> Four-site Ramsey imaging with a discarded uniform common phase, initially hidden loads and final bright bits. Model calculations and synthetic examples only.
+
+## Reader routes
+
+- [Overview](README.md) explains why equal brightness need not mean equal information.
+- [Scientific account](science/README.md) separates binary map selection from parameter recovery.
+- [Learning](learning/README.md), [worked fringe calculation](learning/bridge.md) and [milestones](learning/milestones.md) connect one-atom readout to the four-site proofs.
+- [Related work](references/README.md) and [bibliography](references/works.json) give context and source records.
+
+## Scientific questions
+
+- [Symmetry](science/square.md) proves full-load blindness, agreement of all pair marginals for exchangeable loads and optimality of exactly three atoms per prepared trial within that family.
+- [Decision](science/decision.md) fixes the quarter-turn readout. The 95% thresholds are 61 images for a uniform hidden vacancy and 323 for independent 75% loading. Scores use site order 1, 2, 3, 4 and fair ties.
+- [Independent reconstruction](science/reconstruction.md) explains ratio cancellation, calibration of loading and survival, the common phase ambiguity and the obstruction from mask-dependent local shifts.
+- [Correlated reconstruction](science/correlated.md) gives generic inversion from nine probability laws or nineteen with additional control. It requires positive full and three-site load masses. A single-vacancy design alone lacks the reference.
+- [Sample bounds](science/rates.md) distinguish hidden and recorded masks with known independent loading and ideal survival. The weak-interaction loading result allows unknown adjustable local noise. Neither gives a general correlated-data error guarantee.
+- [Proposed experiment](science/experiment.md) derives the ideal eight-segment construction and controls for calibration.
+
+## Reproduction
+
+- [Verification](verification/README.md) gives Python commands, assumptions, exact certificates, numerical tolerances, input conventions and separate tests of the scorer. Population inversion requires repeated data at each profile. A profile is not an image.
