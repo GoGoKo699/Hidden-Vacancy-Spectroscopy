@@ -1,0 +1,158 @@
+[
+  {
+    "title": "Dynamical quantum correlations of Ising models on an arbitrary lattice and their resilience to decoherence",
+    "authors": [
+      "Michael Foss-Feig",
+      "Kaden R A Hazzard",
+      "John J Bollinger",
+      "Ana Maria Rey",
+      "Charles W Clark"
+    ],
+    "year": 2013,
+    "arxiv": "1306.0172",
+    "url": "https://arxiv.org/abs/1306.0172",
+    "role": "Equal-time Ising correlators"
+  },
+  {
+    "title": "Accessing Rydberg-dressed interactions using many-body Ramsey dynamics",
+    "authors": [
+      "Rick Mukherjee",
+      "Thomas C. Killian",
+      "Kaden R. A. Hazzard"
+    ],
+    "year": 2015,
+    "arxiv": "1511.08856",
+    "url": "https://arxiv.org/abs/1511.08856",
+    "role": "Many-body Ramsey probes"
+  },
+  {
+    "title": "Correlation spectroscopy with multi-qubit-enhanced phase estimation",
+    "authors": [
+      "H. Hainzer",
+      "D. Kiesenhofer",
+      "T. Ollikainen",
+      "M. Bock",
+      "F. Kranzl",
+      "M. K. Joshi",
+      "G. Yoeli",
+      "R. Blatt",
+      "T. Gefen",
+      "C. F. Roos"
+    ],
+    "year": 2022,
+    "arxiv": "2203.12656",
+    "url": "https://arxiv.org/abs/2203.12656",
+    "role": "Common phase noise"
+  },
+  {
+    "title": "Hamiltonian learning for 300 trapped ion qubits with long-range couplings",
+    "authors": [
+      "S.-A. Guo",
+      "Y.-K. Wu",
+      "J. Ye",
+      "L. Zhang",
+      "Y. Wang",
+      "W.-Q. Lian",
+      "R. Yao",
+      "Y.-L. Xu",
+      "C. Zhang",
+      "Y.-Z. Xu",
+      "B.-X. Qi",
+      "P.-Y. Hou",
+      "L. He",
+      "Z.-C. Zhou",
+      "L.-M. Duan"
+    ],
+    "year": 2024,
+    "arxiv": "2408.03801",
+    "url": "https://arxiv.org/abs/2408.03801",
+    "role": "Time-resolved ion measurements"
+  },
+  {
+    "title": "Learning interactions between Rydberg atoms",
+    "authors": [
+      "Olivier Simard",
+      "Anna Dawid",
+      "Joseph Tindall",
+      "Michel Ferrero",
+      "Anirvan M. Sengupta",
+      "Antoine Georges"
+    ],
+    "year": 2024,
+    "arxiv": "2412.12019",
+    "url": "https://arxiv.org/abs/2412.12019",
+    "role": "Ground-state learning"
+  },
+  {
+    "title": "Out-of-control Hamiltonian Learning",
+    "authors": [
+      "Weiyuan Gong",
+      "Muzhou Ma",
+      "Sitan Chen",
+      "Jordan Cotler",
+      "Hsin-Yuan Huang"
+    ],
+    "year": 2026,
+    "arxiv": "2610.06709",
+    "url": "https://arxiv.org/abs/2610.06709",
+    "role": "Restricted controls"
+  },
+  {
+    "title": "Realizing distance-selective interactions in a Rydberg-dressed atom array",
+    "authors": [
+      "Simon Hollerith",
+      "Kritsana Srakaew",
+      "David Wei",
+      "Antonio Rubio-Abadal",
+      "Daniel Adler",
+      "Pascal Weckesser",
+      "Andreas Kruckenhauser",
+      "Valentin Walther",
+      "Rick van Bijnen",
+      "Jun Rui",
+      "Christian Gross",
+      "Immanuel Bloch",
+      "Johannes Zeiher"
+    ],
+    "year": 2021,
+    "arxiv": "2110.10125",
+    "url": "https://arxiv.org/abs/2110.10125",
+    "role": "Three-spin correlations"
+  },
+  {
+    "title": "Parallel implementation of high-fidelity multi-qubit gates with neutral atoms",
+    "authors": [
+      "Harry Levine",
+      "Alexander Keesling",
+      "Giulia Semeghini",
+      "Ahmed Omran",
+      "Tout T. Wang",
+      "Sepehr Ebadi",
+      "Hannes Bernien",
+      "Markus Greiner",
+      "Vladan Vuletić",
+      "Hannes Pichler",
+      "Mikhail D. Lukin"
+    ],
+    "year": 2019,
+    "arxiv": "1908.06101",
+    "url": "https://arxiv.org/abs/1908.06101",
+    "role": "Blockade pulses"
+  },
+  {
+    "title": "Quantum and Atom Optics",
+    "authors": [
+      "Daniel A. Steck"
+    ],
+    "year": 2026,
+    "revision": "0.16.11, 28 October 2026",
+    "url": "https://atomoptics-nas.uoregon.edu/~dsteck/teaching/quantum-optics/quantum-optics-notes.pdf",
+    "role": "Educational anchor"
+  },
+  {
+    "title": "Parallel Rydberg Phase Crosstalk",
+    "repository": "GoGoKo699/Parallel-Rydberg-Phase-Crosstalk",
+    "url": "https://github.com/GoGoKo699/Parallel-Rydberg-Phase-Crosstalk/blob/6cb30f63f0f4f7b12da8f360b3ceebd251e1d2bf/science/pulses.md",
+    "role": "Related two-pulse phase convention"
+  }
+]

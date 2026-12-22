@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="295" viewBox="0 0 900 295" role="img" aria-labelledby="title desc">
+  <title id="title">Two phase maps on the same four-site square</title>
+  <desc id="desc">Clockwise from bottom left the sites are 1, 4, 2, 3. Map A puts 150 degrees on horizontal edges and 30 on vertical edges. Map B swaps them. The diagonals are always 90 degrees. Add a quarter turn on the two right sites.</desc>
+  <rect width="900" height="295" rx="10" fill="#f3f6f8"/>
+  <g font-family="DejaVu Sans, sans-serif" font-size="21" fill="#112c42">
+    <text x="151" y="40" text-anchor="middle" font-size="23" font-weight="bold">Map A</text>
+    <g transform="translate(151 170)">
+      <path d="M-84 -84L84 84M84 -84L-84 84" stroke="#65768b" stroke-width="4" stroke-dasharray="9 8"/>
+      <g transform="rotate(0)">
+        <path d="M-84 -84H84M-84 84H84" stroke="#007674" stroke-width="11"/>
+        <path d="M-84 -84V84M84 -84V84" stroke="#b95417" stroke-width="5"/>
+      </g>
+      <circle cx="-84" cy="84" r="20" stroke="#112c42" stroke-width="3" fill="white"/>
+      <text x="-84" y="91" text-anchor="middle" font-weight="bold">1</text>
+      <circle cx="84" cy="-84" r="20" stroke="#112c42" stroke-width="3" fill="white"/>
+      <text x="84" y="-77" text-anchor="middle" font-weight="bold">2</text>
+      <circle cx="84" cy="84" r="20" stroke="#112c42" stroke-width="3" fill="white"/>
+      <text x="84" y="91" text-anchor="middle" font-weight="bold">3</text>
+      <circle cx="-84" cy="-84" r="20" stroke="#112c42" stroke-width="3" fill="white"/>
+      <text x="-84" y="-77" text-anchor="middle" font-weight="bold">4</text>
+    </g>
+    <text x="429" y="40" text-anchor="middle" font-size="23" font-weight="bold">Map B</text>
+    <g transform="translate(429 170)">
+      <path d="M-84 -84L84 84M84 -84L-84 84" stroke="#65768b" stroke-width="4" stroke-dasharray="9 8"/>
+      <g transform="rotate(90)">
+        <path d="M-84 -84H84M-84 84H84" stroke="#007674" stroke-width="11"/>
+        <path d="M-84 -84V84M84 -84V84" stroke="#b95417" stroke-width="5"/>
+      </g>
+      <circle cx="-84" cy="84" r="20" stroke="#112c42" stroke-width="3" fill="white"/>
+      <text x="-84" y="91" text-anchor="middle" font-weight="bold">1</text>
+      <circle cx="84" cy="-84" r="20" stroke="#112c42" stroke-width="3" fill="white"/>
+      <text x="84" y="-77" text-anchor="middle" font-weight="bold">2</text>
+      <circle cx="84" cy="84" r="20" stroke="#112c42" stroke-width="3" fill="white"/>
+      <text x="84" y="91" text-anchor="middle" font-weight="bold">3</text>
+      <circle cx="-84" cy="-84" r="20" stroke="#112c42" stroke-width="3" fill="white"/>
+      <text x="-84" y="-77" text-anchor="middle" font-weight="bold">4</text>
+    </g>
+    <text x="595" y="40" font-size="23" font-weight="bold">Pair phase</text>
+    <path d="M601 80h54" stroke="#007674" stroke-width="11"/>
+    <path d="M601 129h54" stroke="#b95417" stroke-width="5"/>
+    <path d="M601 178h54" stroke="#65768b" stroke-width="4" stroke-dasharray="9 8"/>
+    <text x="674" y="87">150°</text><text x="674" y="136">30°</text><text x="674" y="185">90°</text>
+    <path d="M595 210H855" stroke="#adbdc9"/>
+    <text x="595" y="239" font-size="19" font-weight="bold">Analyzer offset</text>
+    <text x="595" y="267" font-size="19">+90° at sites 2 and 3</text>
+  </g>
+</svg>
